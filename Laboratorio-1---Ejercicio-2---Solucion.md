@@ -8,12 +8,12 @@ Hacemos una primera lectura del enunciado, y determinamos cuales son las entidad
 
 El resultado de la priemra lectura es identificar las siguientes entidades;
 * CLINETE : 
-** Numero de cliente
-> * Nombre
-> * Apellido
-> * Lista de telefonos
-> * Fax
-> * Correo electronico
+  * Numero de cliente
+  * Nombre
+  * Apellido
+  * Lista de telefonos
+  * Fax
+  * Correo electronico
 * PEDIDO : 
 > * Numero de pedido
 > * Fecha sociada
