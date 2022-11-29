@@ -17,21 +17,21 @@ El resultado de la priemra lectura es identificar las siguientes entidades;
 * PEDIDO : 
 > * Numero de pedido
 > * Fecha sociada
-> * Persona de contacto
+  * Persona de contacto
 * LINEA DE DETALLE : 
-> * Cantidad
-> * Articulo
+  * Cantidad
+  * Articulo
 * ARTICULO
-> * Descripcion
-> * Categoria
-> * Modelo
+  * Descripcion
+  * Categoria
+  * Modelo
 * REMITO
-> * Lista de lineas de detalle
-> * Fecha de entrega
-> * Direccion de entrega
-> * Nombre y aperllido del receptor
+  * Lista de lineas de detalle
+  * Fecha de entrega
+  * Direccion de entrega
+  * Nombre y aperllido del receptor
 * FACTURA
-> * Numero de factura
-> * Monto
-> * Fecha de cobro
-> * Forma de pago
+  * Numero de factura
+  * Monto
+  * Fecha de cobro
+  * Forma de pago
