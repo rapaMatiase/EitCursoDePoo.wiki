@@ -15,8 +15,8 @@ El resultado de la priemra lectura es identificar las siguientes entidades;
   * Fax
   * Correo electronico
 * PEDIDO : 
-> * Numero de pedido
-> * Fecha sociada
+  * Numero de pedido
+  * Fecha sociada
   * Persona de contacto
 * LINEA DE DETALLE : 
   * Cantidad
