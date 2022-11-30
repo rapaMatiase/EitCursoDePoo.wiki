@@ -6,7 +6,7 @@ El
 
 Hacemos una primera lectura del enunciado, y determinamos cuales son las entidades y sus datos, que posiblemente mas tarde se conviertan en clases. Recordamos que este primer paso es simplemente una lectura rápida donde se ordena la información, todavía no armamos el diagrama de clases.
 
-El resultado de la primera lectura es identificar las siguientes entidades;
+El resultado de la primera lectura es identificar las siguiente lista.
 * CLINETE
 * PEDIDO
 * LINEA DE DETALLE 
@@ -15,8 +15,7 @@ El resultado de la primera lectura es identificar las siguientes entidades;
 * REMITO
 
 ## Paso 2
-Hacemos una segunda lectura para identificar la información asociada a cada una de las entidades y el tipo de estas
-
+Hacemos una segunda lectura para identificar la información asociada a cada una de las entidades y el tipo de estas. Puede ser que a la primera lectura o no te des cuenta que existe varias 
 *CLIENTE
   * Numero de cliente : String 
   * Nombre : String 
@@ -50,7 +49,7 @@ No analizaremos todas las decisiones ya que algunas las consideramos extremadame
 
 ### Item 1
 
-¿Cuál es el tipo de una persona de contacto? o tal vez la pregunta correcta es ¿Qué datos se necesita para contactar a una persona? Un nombre y un numero de teléfono son suficientes. Por lo tanto, el campo podría ser tal vez un String para guardar esos dos datos, y listo. El problema con esa decisión es que no le estamos comunicando al programador que esos son los datos a guardar en ese campo, y ¿Cómo lo resuelvo?. 
+¿Cuál es el tipo de una persona de contacto? o tal vez la pregunta correcta es ¿Qué datos se necesita para contactar a una persona?, ya que el enunciado no aclara esta información. Probablemente pensaste en un nombre, apellido y un numero de teléfono, y si es suficiente. Obvio que se puede agregar mas información como horario de contacto, teléfono secundario, email, etc. Por lo tanto, el campo podría ser tal vez un String para guardar esos dos datos, y listo. El problema con esa decisión es que no le estamos comunicando al programador que esos son los datos a guardar en ese campo, y ¿Cómo lo resuelvo?. 
 
 Ahora como aseguramos a futuro, pero ¿Cuando el usuario final este utilizando la solucion software que guarde ahi un numero de teléfono y nombre? Seguro están pensando en poner un condicional if que analice si el contenido tiene el formato, pero nuestro documento (diagrama de clases) donde comunica que esos son los datos del atributo 'contacto'?. La respuesta es en ningun lado, por lo que debemos pensar un poco mas y tomar una desicion. Dado que el enunciado no revela mucha mas informacion, y deseamos ser lo mas declarativos en nuestro diagrama, podemos obtar por dos soluciones; La primera es crear una nueva entidad Contacto de entrega que tenga los atriubtos de nombre y cliente, La segunda opción es considerar que existe otra entidad que ya tiene estos datos como atributos propios, y es el cliente, por lo que puede ser que un contacto de entrega es el cliente. Recordamos que el enunciado dice que 'un pedido no puede ser realizado por dos clientes simultáneamente' entonces es razonable pensar que es la persona de contacto. La realidad es que como el eneunciado es muy acotado, no nos queda mas que decidir nosotros, pero en la vida real abria que hablar con el analista funcional o con el cliente si es posible.      
 ## Item 2
